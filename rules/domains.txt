@@ -1,0 +1,3 @@
+enterpriseregistration.windows.net
+login.microsoftonline.com
+management.azure.com
